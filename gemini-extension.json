@@ -1,0 +1,10 @@
+{
+  "name": "aeorank",
+  "version": "2.3.0",
+  "description": "AEORank SEO, AEO & GEO diagnostic skills and hosted Streamable HTTP MCP server for Gemini CLI.",
+  "mcpServers": {
+    "aeorank": {
+      "httpUrl": "https://mcp.aeorank.app/mcp"
+    }
+  }
+}

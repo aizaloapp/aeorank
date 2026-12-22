@@ -15,6 +15,34 @@
 
 ---
 
+## 0. Cài Đặt Nhanh (Agent Skills & Plugin Marketplaces)
+
+Cài bộ kỹ năng AEORank cùng máy chủ Remote MCP miễn phí (`https://mcp.aeorank.app/mcp`) vào trợ lý lập trình AI của bạn:
+
+```bash
+# Claude Code Plugin Marketplace (2 lệnh):
+/plugin marketplace add aizaloapp/aeorank
+/plugin install aeorank@aizalo
+
+# Vercel Agent Skills CLI:
+npx skills add aizaloapp/aeorank
+
+# Gemini CLI Extension (sử dụng gemini-extension.json tại thư mục gốc):
+gemini extensions install https://github.com/aizaloapp/aeorank
+```
+
+| Kỹ Năng / Tài Liệu | Đường Dẫn | Vai Trò |
+| :--- | :--- | :--- |
+| **`aeorank-geo-audit`** *(chủ lực)* | [`skills/aeorank-geo-audit/SKILL.md`](./skills/aeorank-geo-audit/SKILL.md) | Kiểm toán GEO-62 qua Hosted MCP, so sánh HTML tĩnh vs DOM render (CSR) và quy trình đo AI Visibility chống nhiễu |
+| **`ai-crawler-robots-fix`** | [`skills/ai-crawler-robots-fix/SKILL.md`](./skills/ai-crawler-robots-fix/SKILL.md) | Rà soát `robots.txt` cho 7 bot tìm kiếm AI, 7 token huấn luyện và 3 crawler truyền thống (kèm lưu ý thực tế từ hãng) |
+| **`entity-sameas-builder`** | [`skills/entity-sameas-builder/SKILL.md`](./skills/entity-sameas-builder/SKILL.md) | Chuẩn hóa `@graph` JSON-LD, `sameAs` sạch thực thể thương hiệu, `VideoObject` & mở bài Answer-First |
+| **`aeorank-seo-geo-auditor`** *(alias)* | [`skills/aeorank-seo-geo-auditor/SKILL.md`](./skills/aeorank-seo-geo-auditor/SKILL.md) | Con trỏ tương thích ngược điều hướng về `aeorank-geo-audit` |
+| **Kho Tri Thức Mở (`MIT`)** | [`knowledge/README.md`](./knowledge/README.md) · [`findings.md`](./knowledge/findings.md) · [`methodology.md`](./knowledge/methodology.md) | Số liệu ẩn danh đã đối soát (`136` domain) & phương pháp luận kiểm toán 4 trụ cột |
+
+> *Lưu ý phiên bản:* Bộ manifest plugin trên GitHub mang phiên bản **`v2.3.0`**, trong khi `package.json` (`v2.2.1`) và `server.json` (`v2.2.0`) giữ nguyên đúng bản đang xuất bản trên npm và Official MCP Registry. Trang tĩnh GitHub Pages (`docs/*`) được giữ nguyên có chủ ý trong đợt phát hành này.
+
+---
+
 ## 1. Tổng Quan & Vì Sao Nên Dùng Động Cơ Kiểm Toán AEORank?
 
 **AEORank** đánh giá website toàn diện trên **9 trụ cột kỹ thuật**, kết hợp **`62` quy tắc kiểm tra tất định** (`56` quy tắc cấp trang + `6` quy tắc cấp toàn Sitemap bám sát Google Search Central & RFC 9727) cùng **`14` chỉ số thẩm định ngữ nghĩa `AEO-Sem`** (tổng hợp từ `18` tín hiệu phân loại ngữ nghĩa), **`6` tín hiệu sẵn sàng cho Tác nhân AI (Agentic Web)** và **kiểm tra trích dẫn thực tế trên 4 AI** (*Perplexity, Google AI Mode, ChatGPT, Google Gemini*).

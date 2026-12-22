@@ -1,0 +1,15 @@
+{
+  "name": "aeorank",
+  "version": "2.3.0",
+  "description": "Live GEO-62 Technical SEO, AEO & GEO diagnostics, AI crawler robots.txt checks, and entity schema skills powered by the hosted AEORank Streamable HTTP MCP server.",
+  "author": {
+    "name": "AEORank Engineering",
+    "url": "https://aeorank.app"
+  },
+  "homepage": "https://aeorank.app",
+  "repository": "https://github.com/aizaloapp/aeorank",
+  "license": "MIT",
+  "skills": [
+    "./skills"
+  ]
+}

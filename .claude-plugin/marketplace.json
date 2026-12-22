@@ -1,0 +1,20 @@
+{
+  "name": "aizalo",
+  "metadata": {
+    "description": "Open SEO, AEO & GEO agent skills from AEORank (aeorank.app)"
+  },
+  "owner": {
+    "name": "AEORank Engineering",
+    "url": "https://aeorank.app"
+  },
+  "plugins": [
+    {
+      "name": "aeorank",
+      "source": "./",
+      "description": "Live GEO-62 Technical SEO, AEO & GEO diagnostics, AI crawler checks, and entity schema skills via hosted MCP.",
+      "version": "2.3.0",
+      "license": "MIT",
+      "homepage": "https://aeorank.app"
+    }
+  ]
+}

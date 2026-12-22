@@ -15,6 +15,34 @@
 
 ---
 
+## 0. Quick Install (Agent Skills & Plugin Marketplaces)
+
+Install the AEORank skills and hosted zero-auth MCP server (`https://mcp.aeorank.app/mcp`) into your coding agent in seconds:
+
+```bash
+# Claude Code Plugin Marketplace (2 commands):
+/plugin marketplace add aizaloapp/aeorank
+/plugin install aeorank@aizalo
+
+# Vercel Agent Skills CLI:
+npx skills add aizaloapp/aeorank
+
+# Gemini CLI Extension (uses gemini-extension.json in repo root):
+gemini extensions install https://github.com/aizaloapp/aeorank
+```
+
+| Skill / Resource | Path | Purpose |
+| :--- | :--- | :--- |
+| **`aeorank-geo-audit`** *(flagship)* | [`skills/aeorank-geo-audit/SKILL.md`](./skills/aeorank-geo-audit/SKILL.md) | Live GEO-62 audit via Hosted MCP, static HTML vs. rendered DOM (CSR) check, and anti-noise AI visibility protocol |
+| **`ai-crawler-robots-fix`** | [`skills/ai-crawler-robots-fix/SKILL.md`](./skills/ai-crawler-robots-fix/SKILL.md) | `robots.txt` audit across 7 AI Search Bots, 7 AI Training tokens, and 3 Search Crawlers (with vendor caveats) |
+| **`entity-sameas-builder`** | [`skills/entity-sameas-builder/SKILL.md`](./skills/entity-sameas-builder/SKILL.md) | Clean JSON-LD `@graph`, brand-pure `sameAs`, `VideoObject` clip rules & answer-first openings |
+| **`aeorank-seo-geo-auditor`** *(alias)* | [`skills/aeorank-seo-geo-auditor/SKILL.md`](./skills/aeorank-seo-geo-auditor/SKILL.md) | Compatibility alias pointing to `aeorank-geo-audit` |
+| **Public Knowledge Base (`MIT`)** | [`knowledge/README.md`](./knowledge/README.md) · [`findings.md`](./knowledge/findings.md) · [`methodology.md`](./knowledge/methodology.md) | Anonymized findings (`136` domains reconciled) & four-pillar audit methodology |
+
+> *Version note:* GitHub plugin manifests use **`v2.3.0`** while `package.json` (`v2.2.1`) and `server.json` (`v2.2.0`) stay pinned to their live npm and Official MCP Registry releases. Static GitHub Pages (`docs/*`) remain intentionally unchanged in this release.
+
+---
+
 ## 1. Overview & Why Use the AEORank Execution Engine?
 
 **AEORank** evaluates websites across **9 core pillars** combining **`62` deterministic technical checks** (`56` single-page rules + `6` multi-page Sitemap rules anchored in Google Search Central & RFC 9727) with **`14` AEORank Semantic Engine (`AEO-Sem`) dimensions** (synthesized from `18` typed semantic signals), **`6` Agentic Web Readiness signals**, and **live 4-AI citation checks** (*Perplexity, Google AI Mode, ChatGPT, Google Gemini*).
